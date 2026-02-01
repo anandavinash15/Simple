@@ -1,0 +1,149 @@
+import hashlib
+import os
+
+USERS_FILE = "users.txt"
+
+# --- Helper Functions ---
+def hash_password(password):
+    return hashlib.sha256(password.encode()).hexdigest()
+
+def load_users():
+    users = {}
+    if os.path.exists(USERS_FILE):
+        with open(USERS_FILE, "r") as f:
+            for line in f:
+                username, hashed_pw = line.strip().split(",")
+                users[username] = hashed_pw
+    return users
+
+def save_user(username, password):
+    with open(USERS_FILE, "a") as f:
+        f.write(f"{username},{hash_password(password)}\n")
+
+# --- Authentication ---
+def register():
+    users = load_users()
+    username = input("Enter new username: ")
+    if username in users:
+        print("Username already exists!")
+        return None
+    password = input("Enter password: ")
+    save_user(username, password)
+    print("Registration successful!")
+    return username
+
+def login():
+    users = load_users()
+    username = input("Enter username: ")
+    password = input("Enter password: ")
+    if username in users and users[username] == hash_password(password):
+        print("Login successful!")
+        return username
+    else:
+        print("Invalid credentials.")
+        return None
+
+# --- Task Management ---
+def task_file(username):
+    return f"tasks_{username}.txt"
+
+def add_task(username):
+    task_desc = input("Enter task description: ")
+    tasks = load_tasks(username)
+    task_id = len(tasks) + 1
+    tasks.append({"id": task_id, "desc": task_desc, "status": "Pending"})
+    save_tasks(username, tasks)
+    print("Task added successfully!")
+
+def load_tasks(username):
+    tasks = []
+    file = task_file(username)
+    if os.path.exists(file):
+        with open(file, "r") as f:
+            for line in f:
+                tid, desc, status = line.strip().split("|")
+                tasks.append({"id": int(tid), "desc": desc, "status": status})
+    return tasks
+
+def save_tasks(username, tasks):
+    file = task_file(username)
+    with open(file, "w") as f:
+        for t in tasks:
+            f.write(f"{t['id']}|{t['desc']}|{t['status']}\n")
+
+def view_tasks(username):
+    tasks = load_tasks(username)
+    if not tasks:
+        print("No tasks found.")
+    else:
+        for t in tasks:
+            print(f"ID: {t['id']} | {t['desc']} | {t['status']}")
+
+def mark_completed(username):
+    tasks = load_tasks(username)
+    tid = int(input("Enter task ID to mark completed: "))
+    for t in tasks:
+        if t["id"] == tid:
+            t["status"] = "Completed"
+            save_tasks(username, tasks)
+            print("Task marked as completed!")
+            return
+    print("Task not found.")
+
+def delete_task(username):
+    tasks = load_tasks(username)
+    tid = int(input("Enter task ID to delete: "))
+    tasks = [t for t in tasks if t["id"] != tid]
+    save_tasks(username, tasks)
+    print("Task deleted!")
+
+# --- Menu ---
+def menu(username):
+    while True:
+        print("\n--- Task Manager ---")
+        print("1. Add Task")
+        print("2. View Tasks")
+        print("3. Mark Task as Completed")
+        print("4. Delete Task")
+        print("5. Logout")
+        choice = input("Choose an option: ")
+        
+        if choice == "1":
+            add_task(username)
+        elif choice == "2":
+            view_tasks(username)
+        elif choice == "3":
+            mark_completed(username)
+        elif choice == "4":
+            delete_task(username)
+        elif choice == "5":
+            print("Logging out...")
+            break
+        else:
+            print("Invalid choice!")
+
+# --- Main Program ---
+def main():
+    while True:
+        print("\n--- Welcome ---")
+        print("1. Register")
+        print("2. Login")
+        print("3. Exit")
+        choice = input("Choose an option: ")
+        
+        if choice == "1":
+            user = register()
+            if user:
+                menu(user)
+        elif choice == "2":
+            user = login()
+            if user:
+                menu(user)
+        elif choice == "3":
+            print("Goodbye!")
+            break
+        else:
+            print("Invalid choice!")
+
+if __name__ == "__main__":
+    main()
