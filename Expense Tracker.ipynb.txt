@@ -1,0 +1,347 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e7410793-4a86-42ae-ad9a-db5fafe11bb6",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d9221b91-6c8b-4028-a31b-79895bf8b9a0",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter choice:  5000\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Invalid choice. Try again.\n",
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter choice:  1\n",
+      "Enter budget amount:  5000\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Monthly budget set to: 5000.0\n",
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter choice:  2\n",
+      "Enter expense amount:  4000\n",
+      "Enter category:  food\n",
+      "Enter description:  Lunch\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Expense added successfully!\n",
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter choice:  2\n",
+      "Enter expense amount:  100\n",
+      "Enter category:  Bill\n",
+      "Enter description:  Mobile Bill\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Expense added successfully!\n",
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter choice:  3\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "2026-02-01 - food: 4000.0 (Lunch)\n",
+      "2026-02-01 - Bill: 100.0 (Mobile Bill)\n",
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter choice:  4\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Total spent: 4100.0\n",
+      "Remaining budget: 900.0\n",
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter choice:  5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Expenses saved to file.\n",
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    },
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter choice:  6\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Expenses loaded successfully.\n",
+      "\n",
+      "--- Expense Tracker Menu ---\n",
+      "1. Set Monthly Budget\n",
+      "2. Add Expense\n",
+      "3. View Expenses\n",
+      "4. Track Budget\n",
+      "5. Save Expenses\n",
+      "6. Load Expenses\n",
+      "7. Exit\n"
+     ]
+    }
+   ],
+   "source": [
+    "import json\n",
+    "from datetime import datetime\n",
+    "\n",
+    "class ExpenseTracker:\n",
+    "    def __init__(self):\n",
+    "        self.expenses = []\n",
+    "        self.budget = 0\n",
+    "\n",
+    "    def set_budget(self, amount):\n",
+    "        self.budget = amount\n",
+    "        print(f\"Monthly budget set to: {self.budget}\")\n",
+    "\n",
+    "    def add_expense(self, amount, category, description):\n",
+    "        expense = {\n",
+    "            \"amount\": amount,\n",
+    "            \"category\": category,\n",
+    "            \"description\": description,\n",
+    "            \"date\": datetime.now().strftime(\"%Y-%m-%d\")\n",
+    "        }\n",
+    "        self.expenses.append(expense)\n",
+    "        print(\"Expense added successfully!\")\n",
+    "\n",
+    "    def view_expenses(self):\n",
+    "        if not self.expenses:\n",
+    "            print(\"No expenses recorded yet.\")\n",
+    "            return\n",
+    "        for exp in self.expenses:\n",
+    "            print(f\"{exp['date']} - {exp['category']}: {exp['amount']} ({exp['description']})\")\n",
+    "\n",
+    "    def track_budget(self):\n",
+    "        total_spent = sum(exp[\"amount\"] for exp in self.expenses)\n",
+    "        print(f\"Total spent: {total_spent}\")\n",
+    "        print(f\"Remaining budget: {self.budget - total_spent}\")\n",
+    "\n",
+    "    def save_to_file(self, filename=\"expenses.json\"):\n",
+    "        with open(filename, \"w\") as f:\n",
+    "            json.dump({\"budget\": self.budget, \"expenses\": self.expenses}, f)\n",
+    "        print(\"Expenses saved to file.\")\n",
+    "\n",
+    "    def load_from_file(self, filename=\"expenses.json\"):\n",
+    "        try:\n",
+    "            with open(filename, \"r\") as f:\n",
+    "                data = json.load(f)\n",
+    "                self.budget = data[\"budget\"]\n",
+    "                self.expenses = data[\"expenses\"]\n",
+    "            print(\"Expenses loaded successfully.\")\n",
+    "        except FileNotFoundError:\n",
+    "            print(\"No saved file found.\")\n",
+    "\n",
+    "def menu():\n",
+    "    tracker = ExpenseTracker()\n",
+    "    while True:\n",
+    "        print(\"\\n--- Expense Tracker Menu ---\")\n",
+    "        print(\"1. Set Monthly Budget\")\n",
+    "        print(\"2. Add Expense\")\n",
+    "        print(\"3. View Expenses\")\n",
+    "        print(\"4. Track Budget\")\n",
+    "        print(\"5. Save Expenses\")\n",
+    "        print(\"6. Load Expenses\")\n",
+    "        print(\"7. Exit\")\n",
+    "\n",
+    "        choice = input(\"Enter choice: \")\n",
+    "\n",
+    "        if choice == \"1\":\n",
+    "            amount = float(input(\"Enter budget amount: \"))\n",
+    "            tracker.set_budget(amount)\n",
+    "        elif choice == \"2\":\n",
+    "            amount = float(input(\"Enter expense amount: \"))\n",
+    "            category = input(\"Enter category: \")\n",
+    "            description = input(\"Enter description: \")\n",
+    "            tracker.add_expense(amount, category, description)\n",
+    "        elif choice == \"3\":\n",
+    "            tracker.view_expenses()\n",
+    "        elif choice == \"4\":\n",
+    "            tracker.track_budget()\n",
+    "        elif choice == \"5\":\n",
+    "            tracker.save_to_file()\n",
+    "        elif choice == \"6\":\n",
+    "            tracker.load_from_file()\n",
+    "        elif choice == \"7\":\n",
+    "            print(\"Exiting... Goodbye!\")\n",
+    "            break\n",
+    "        else:\n",
+    "            print(\"Invalid choice. Try again.\")\n",
+    "\n",
+    "if __name__ == \"__main__\":\n",
+    "    menu()\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ce23ef13-f469-4b2d-909a-01cb607db5e4",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
+
